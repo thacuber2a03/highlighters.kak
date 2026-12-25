@@ -1,6 +1,6 @@
 # highlighters.kak
 
-a collection of [Kakoune](https://github.com/mawww/kakoune) syntax highlighters for various programming languages
+an opinionated collection of [Kakoune](https://github.com/mawww/kakoune) editor support files for miscellaneous programming languages
 
 ## list of current languages
 
